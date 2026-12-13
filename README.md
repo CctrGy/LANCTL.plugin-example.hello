@@ -31,8 +31,8 @@ lanip hello-inventory
 ```
 
 El paquete se instala desactivado; la activación requiere conceder el permiso
-`command.register`. El ejemplo utiliza el runtime `isolated` y no necesita
-confianza para ejecutar código dentro del proceso principal de LANCTL.
+`command.register`. El ejemplo utiliza el runtime `isolated`: su código se
+ejecuta en un proceso separado y no requiere la opción `--trust`.
 
 ## Instalación desde GitHub
 
